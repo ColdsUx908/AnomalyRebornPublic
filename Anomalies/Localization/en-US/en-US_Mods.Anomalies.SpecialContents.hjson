@@ -77,6 +77,51 @@ Contributor: {
 		ImmaculateBolt.DisplayName: Immaculate Bolt
 	}
 
+	Serenade: {
+		DisplayName: Serenade
+		Tooltip:
+			'''
+			Right-click to summon Serenade to fight alongside you.
+			When Serenade is unsummoned, left-click to wield it as a weapon.
+			Press R to pet it (you'd better not bother it too often).
+			Hold Left Alt and right-click Serenade in your inventory to toggle whether it fights.
+			'''
+
+		Dialogue: {
+			FirstRelease1: Was it you…? Did you set me free?
+			FirstRelease2: You reek of bloodshed and disregard for life…
+			FirstRelease3: We could have a lot of fun together…
+			FirstRelease4: As long as you remember to be nice to me!
+			Battle1: Come on! Let's kill!
+			Battle2: Yes! Kill them!
+			Battle3: Keep hunting!
+			Battle4: I've never been wielded like this before.
+			CombatEnabled: Serenade will attack enemies.
+			CombatDisabled: Serenade has stopped attacking enemies.
+			Sleepy: I'm sleepy…
+			Recall: All right. Just hold me by the hilt.
+			Redeploy: Need me again? Of course you do.
+			Idle1: Hey, go hit something already!
+			Idle2: Who are we fighting?!
+			Idle3: Where are the monsters?!
+			Idle4: Sooo boooring!
+			Idle5: I thought we were going to fight.
+			Idle6: Why can't we just kill things together?
+			Wake1: I'm never letting you out of my sight again.
+			Wake2: I missed you so much.
+			Wake3: We're happiest when we're together.
+			Wake4: I hope you've got food ready for me.
+			Wake5: From now on, it's just you and me.
+			Petting: Mmm… that feels nice.
+			PettingAgain: Hey, once is enough.
+			PettingRetaliation: I said that's enough!
+			PettingDeath: "{0} met an untimely end."
+		}
+
+		SerenadeFlyingSword.DisplayName: Serenade Flying Sword
+		SerenadeSlash.DisplayName: Serenade Slash
+	}
+
 	VacuousBlack: {
 		DisplayName: Vacuous Black
 		Tooltip: Summon vacuous darkness to devour everything

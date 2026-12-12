@@ -77,6 +77,51 @@ Contributor: {
 		ImmaculateBolt.DisplayName: 纯白之光
 	}
 
+	Serenade: {
+		DisplayName: 夜歌
+		Tooltip:
+			'''
+			右键召唤夜歌协助你战斗，
+			未召唤时可左键手持夜歌作为武器。
+			按下R键“抚摸”（你最好不要频繁打扰它）
+			同时按下左Alt和右键来决定夜歌是否战斗。
+			'''
+
+		Dialogue: {
+			FirstRelease1: 是你……是你帮我解救出来的吗？
+			FirstRelease2: 你的身上散发着血腥杀戮和漠视生命的味道……
+			FirstRelease3: 我们或许可以在一起玩的很开心……
+			FirstRelease4: 只要你记得对我好！
+			Battle1: 来！杀啊
+			Battle2: 好啊！杀了他们
+			Battle3: 继续狩猎吧！
+			Battle4: 我从来没有被这样掌握过。
+			CombatEnabled: 夜歌会主动攻击敌怪。
+			CombatDisabled: 夜歌已停止攻击敌怪。
+			Sleepy: 困了……
+			Recall: 好吧。记得握剑柄。
+			Redeploy: 又需要我了？我就知道。
+			Idle1: 嗨，快打点什么东西啊！
+			Idle2: 我们要和谁战斗？！
+			Idle3: 怪物在哪里呀？！
+			Idle4: 超～无～聊
+			Idle5: 说好的战斗呢？
+			Idle6: 为什么我们就不能在一起杀敌呢？
+			Wake1: 我不会再让你离开我的视线了。
+			Wake2: 我好想你哦。
+			Wake3: 我们在一起的时候最开心了。
+			Wake4: 希望你给我准备好了食物。
+			Wake5: 从今以后，只有我和你在一起了。
+			Petting: 唔……还挺舒服的。
+			PettingAgain: 喂，摸一下就够了。
+			PettingRetaliation: 我说够了！
+			PettingDeath: "{0}死于非命。"
+		}
+
+		SerenadeFlyingSword.DisplayName: 夜歌飞剑
+		SerenadeSlash.DisplayName: 夜歌斩击
+	}
+
 	VacuousBlack: {
 		DisplayName: 纯黑
 		Tooltip: 召唤纯黑之暗，吞噬一切
